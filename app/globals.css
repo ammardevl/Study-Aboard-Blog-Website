@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF8F3;
+  color: #1B2A4A;
+}
+
+.prose h2 {
+  font-family: var(--font-fraunces), serif;
+}
+
+::selection {
+  background-color: #D9A441;
+  color: #1B2A4A;
+}

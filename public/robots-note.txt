@@ -1,0 +1,1 @@
+robots.txt and sitemap.xml are generated dynamically by app/robots.js and app/sitemap.js — no static file needed here.

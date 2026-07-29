@@ -1,0 +1,13 @@
+[
+  { "slug": "united-states", "name": "United States", "region": "North America", "blurb": "Home to the world's largest concentration of top-ranked universities and the flagship Fulbright program.", "flag": "🇺🇸" },
+  { "slug": "united-kingdom", "name": "United Kingdom", "region": "Europe", "blurb": "Historic institutions like Oxford and Cambridge alongside globally competitive scholarships like Chevening.", "flag": "🇬🇧" },
+  { "slug": "germany", "name": "Germany", "region": "Europe", "blurb": "Low or no tuition at public universities, plus one of the world's largest funding bodies, DAAD.", "flag": "🇩🇪" },
+  { "slug": "europe", "name": "Europe (Erasmus Mundus)", "region": "Europe", "blurb": "Study across multiple European countries in one fully funded joint master's degree.", "flag": "🇪🇺" },
+  { "slug": "china", "name": "China", "region": "Asia", "blurb": "Rapidly growing higher education system with generous government scholarships across all degree levels.", "flag": "🇨🇳" },
+  { "slug": "south-korea", "name": "South Korea", "region": "Asia", "blurb": "Global Korea Scholarship combines full funding with a year of Korean language training.", "flag": "🇰🇷" },
+  { "slug": "japan", "name": "Japan", "region": "Asia", "blurb": "MEXT scholarships fund students at every level, from undergraduate to doctoral research.", "flag": "🇯🇵" },
+  { "slug": "australia", "name": "Australia", "region": "Oceania", "blurb": "Australia Awards and university-specific scholarships support students across the Indo-Pacific and beyond.", "flag": "🇦🇺" },
+  { "slug": "new-zealand", "name": "New Zealand", "region": "Oceania", "blurb": "Government scholarships prioritizing students from Pacific, Asian, African and Latin American partner countries.", "flag": "🇳🇿" },
+  { "slug": "switzerland", "name": "Switzerland", "region": "Europe", "blurb": "Home to world-leading research universities and the Swiss Government Excellence Scholarships.", "flag": "🇨🇭" },
+  { "slug": "canada", "name": "Canada", "region": "North America", "blurb": "Welcoming immigration pathways and prestigious awards like the Lester B. Pearson Scholarship.", "flag": "🇨🇦" }
+]
