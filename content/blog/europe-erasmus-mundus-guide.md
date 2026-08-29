@@ -1,6 +1,6 @@
 ---
 title: "Erasmus Mundus Joint Masters 2026: Eligibility, Benefits & Application Guide"
-description: "A complete guide to Erasmus Mundus Joint Master's degrees — eligibility, funding coverage, required documents, deadlines, official links, and tips for a multi-country application."
+description: "A complete guide to Erasmus Mundus Joint Master's degrees, eligibility, funding coverage, required documents, deadlines, official links, and tips for a multi-country application."
 excerpt: "How to win a fully funded joint master's degree spanning two or more European countries."
 date: "2026-06-18"
 countrySlug: "europe"
@@ -18,7 +18,7 @@ readTime: "8 min read"
 - Hold, or be about to complete, a bachelor's degree (or equivalent, generally 180 ECTS credits) relevant to the chosen joint master's programme
 - Meet the academic requirements set by the specific consortium (grades, prerequisite coursework, sometimes a personal statement or interview)
 - Show English (or the programme's language of instruction) proficiency, typically IELTS 6.0–6.5 or equivalent
-- Applicants of **any nationality** may apply — EMJM funds both "Programme Country" and "Partner Country" nationals, though scholarship allocation quotas can differ
+- Applicants of **any nationality** may apply, EMJM funds both "Programme Country" and "Partner Country" nationals, though scholarship allocation quotas can differ
 
 ## Benefits
 
@@ -42,11 +42,11 @@ EMJM scholarships are among the most generous fully funded awards available:
 ## Application Process
 
 1. **Browse the EMJM catalogue** on the European Commission's education portal to find joint master's programmes matching your field.
-2. **Review the specific consortium's requirements and deadline** — each joint master's manages its own admissions process independently.
+2. **Review the specific consortium's requirements and deadline**, each joint master's manages its own admissions process independently.
 3. **Prepare a motivation letter tailored to the specific joint programme**, referencing why studying across its particular partner universities fits your goals.
 4. **Submit your application directly through the programme's dedicated application system.**
-5. **Interview** (for some programmes) — often conducted online.
-6. **Scholarship allocation** — most successful applicants are automatically considered for EMJM scholarship funding as part of admission, though this varies by consortium.
+5. **Interview** (for some programmes), often conducted online.
+6. **Scholarship allocation**, most successful applicants are automatically considered for EMJM scholarship funding as part of admission, though this varies by consortium.
 
 ## Deadlines
 
@@ -54,13 +54,13 @@ Deadlines are set independently by each joint master's programme, generally fall
 
 ## Official Application Link
 
-👉 [Erasmus Mundus Joint Masters — Official Catalogue](https://education.ec.europa.eu/education-levels/higher-education/erasmus-mundus)
+👉 [Erasmus Mundus Joint Masters, Official Catalogue](https://education.ec.europa.eu/education-levels/higher-education/erasmus-mundus)
 
 _(Once you select your specific joint master's programme, add its dedicated application portal link here.)_
 
 ## Helpful Tips
 
-- Apply to multiple joint master's programmes if your field allows it — each has an independent selection process and different odds.
+- Apply to multiple joint master's programmes if your field allows it, each has an independent selection process and different odds.
 - Highlight adaptability and cross-cultural experience in your motivation letter; EMJM programmes value students who thrive while relocating between countries.
 - Check whether your chosen programme's partner universities require any specific prerequisite courses before applying.
 - Because you'll typically live in two or more countries, research visa requirements for each host country early.
@@ -68,10 +68,10 @@ _(Once you select your specific joint master's programme, add its dedicated appl
 ## Frequently Asked Questions
 
 **Do I apply to Erasmus Mundus directly, or to each university separately?**
-You apply directly to the joint master's consortium through its own dedicated application portal — not to the individual partner universities separately.
+You apply directly to the joint master's consortium through its own dedicated application portal, not to the individual partner universities separately.
 
 **Is funding guaranteed if I'm admitted?**
-Not always — some programmes admit more students than they can fund, so being admitted and receiving the EMJM scholarship can be separate outcomes. Check the specific programme's scholarship allocation process.
+Not always, some programmes admit more students than they can fund, so being admitted and receiving the EMJM scholarship can be separate outcomes. Check the specific programme's scholarship allocation process.
 
 **Can partner-country nationals fully access EMJM scholarships?**
 Yes, though the number of scholarship slots reserved for partner-country versus programme-country nationals can vary by consortium and by year.

@@ -11,12 +11,12 @@ export default function TermsPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-16">
       <Breadcrumbs items={[{ label: 'Terms & Conditions' }]} />
-      <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink-700 mb-3">Terms & Conditions</h1>
-      <p className="text-sm text-ash mb-8">Last updated: [DATE — update before publishing]</p>
-      <div className="prose prose-lg max-w-none text-ink-600">
+      <h1 className="font-display text-4xl sm:text-5xl font-bold text-ink-800 tracking-tight mb-3">Terms & Conditions</h1>
+      <p className="text-sm text-ink-500 mb-10">Last updated: [DATE, update before publishing]</p>
+      <div className="prose prose-lg max-w-none">
         <p>
-          By accessing and using {site.name} ("the Site"), you agree to the following terms. This is a starter
-          template — please have it reviewed by a qualified professional before publishing.
+          By accessing and using {site.name} (&ldquo;the Site&rdquo;), you agree to the following terms. This is a starter
+          template; please have it reviewed by a qualified professional before publishing.
         </p>
         <h2>Use of content</h2>
         <p>
@@ -26,9 +26,9 @@ export default function TermsPage() {
         </p>
         <h2>No guarantee of outcomes</h2>
         <p>
-          We do not guarantee admission, scholarship award, or visa approval for any user. Scholarship details
-          (deadlines, eligibility, funding amounts) may change without notice; always verify current information on
-          the official scholarship or university website before relying on it or applying.
+          We do not guarantee admission, scholarship award, or visa approval for any user. Scholarship details,
+          including deadlines, eligibility, and funding amounts, may change without notice; always verify current
+          information on the official scholarship or university website before relying on it or applying.
         </p>
         <h2>AI recommendation tool</h2>
         <p>

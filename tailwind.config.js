@@ -8,49 +8,51 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        // Primary neutral scale , anchored on the Space Indigo / Blue Slate / Lavender Grey palette.
         ink: {
-          DEFAULT: '#1B2A4A',
-          50: '#EEF1F7',
-          100: '#D6DCEA',
-          200: '#AEBAD5',
-          300: '#8697C0',
-          400: '#5E75AB',
-          500: '#3B5296',
-          600: '#2B3E77',
-          700: '#1B2A4A',
-          800: '#141F38',
-          900: '#0D1526',
+          DEFAULT: '#2B2D42',
+          50: '#F6F7F9',
+          100: '#EFF3F5', // Platinum
+          200: '#DDE2E8',
+          300: '#BDC6D1', // Pale Slate
+          400: '#8D99AE', // Lavender Grey
+          500: '#6B7386',
+          600: '#5C6378', // Blue Slate
+          700: '#454863',
+          800: '#2B2D42', // Space Indigo
+          900: '#1B1C2B',
+          950: '#101019',
         },
-        gold: {
-          DEFAULT: '#D9A441',
-          50: '#FBF3E3',
-          100: '#F6E4C1',
-          200: '#EFD097',
-          300: '#E7BB6D',
-          400: '#DFA744',
-          500: '#D9A441',
-          600: '#B8842A',
-          700: '#8C6520',
-          800: '#5F4416',
-          900: '#33240C',
+        // Brass accent , used sparingly for premium emphasis (badges, focus, CTAs).
+        brass: {
+          50: '#FBF7EF',
+          100: '#F3E7CE',
+          200: '#E6D0A3',
+          300: '#D6B677',
+          400: '#C39F54',
+          500: '#AC8740',
+          600: '#8B6B32',
+          700: '#6B5127',
         },
-        paper: '#FAF8F3',
-        ash: '#6B7280',
+        paper: '#F7F8FA',
       },
       fontFamily: {
-        display: ['var(--font-fraunces)', 'Georgia', 'serif'],
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-sans)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
-      backgroundImage: {
-        'stamp-ring': 'radial-gradient(circle, transparent 60%, currentColor 61%, currentColor 63%, transparent 64%)',
+      letterSpacing: {
+        tightest: '-0.04em',
+      },
+      maxWidth: {
+        '8xl': '90rem',
       },
       animation: {
-        'fade-up': 'fadeUp 0.6s ease-out both',
-        'fade-in': 'fadeIn 0.8s ease-out both',
+        'fade-up': 'fadeUp 0.5s cubic-bezier(0.16,1,0.3,1) both',
+        'fade-in': 'fadeIn 0.5s ease-out both',
       },
       keyframes: {
         fadeUp: {
-          '0%': { opacity: '0', transform: 'translateY(16px)' },
+          '0%': { opacity: '0', transform: 'translateY(10px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
         fadeIn: {

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Landmark, ArrowUpRight } from 'lucide-react';
 import { getAllScholarships } from '@/lib/scholarships';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
@@ -25,22 +26,29 @@ export default function UniversitiesPage() {
   const universities = all.filter((s) => universityProviders.includes(s.provider));
 
   return (
-    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+    <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8 py-14">
       <Breadcrumbs items={[{ label: 'Universities' }]} />
-      <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink-700 mb-3">Universities</h1>
-      <p className="text-ash max-w-2xl mb-10">
-        Institutions in our database offering their own scholarship programmes for international students, alongside national government awards.
+      <h1 className="font-display text-4xl sm:text-5xl font-bold text-ink-800 tracking-tight mb-4">Universities</h1>
+      <p className="text-lg text-ink-500 max-w-2xl mb-12 leading-relaxed">
+        Institutions in our database running their own scholarship programmes for international students,
+        alongside national government awards.
       </p>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {universities.map((s) => (
           <Link
             key={s.id}
             href={`/scholarships/${s.slug}`}
-            className="rounded-2xl border border-ink-100 bg-white p-6 hover:border-gold-400 hover:shadow-lg transition-all"
+            className="group rounded-2xl border border-ink-100 bg-white p-6 hover:border-ink-800 hover:shadow-xl hover:shadow-ink-100/60 transition-all duration-300"
           >
-            <span className="text-xs font-semibold uppercase tracking-wide text-gold-700">{s.country}</span>
-            <h2 className="font-display text-lg font-semibold text-ink-700 mt-2 mb-2">{s.provider}</h2>
-            <p className="text-sm text-ash">{s.name}</p>
+            <div className="flex items-start justify-between mb-4">
+              <div className="w-10 h-10 rounded-lg bg-ink-50 flex items-center justify-center">
+                <Landmark className="w-5 h-5 text-ink-800" strokeWidth={1.75} />
+              </div>
+              <ArrowUpRight className="w-4 h-4 text-ink-300 group-hover:text-ink-800 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+            </div>
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-ink-500">{s.country}</span>
+            <h2 className="font-display text-lg font-bold text-ink-800 mt-2 mb-2">{s.provider}</h2>
+            <p className="text-sm text-ink-500">{s.name}</p>
           </Link>
         ))}
       </div>

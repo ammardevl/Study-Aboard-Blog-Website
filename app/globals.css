@@ -7,15 +7,62 @@ html {
 }
 
 body {
-  background-color: #FAF8F3;
-  color: #1B2A4A;
-}
-
-.prose h2 {
-  font-family: var(--font-fraunces), serif;
+  background-color: #F7F8FA;
+  color: #2B2D42;
 }
 
 ::selection {
-  background-color: #D9A441;
-  color: #1B2A4A;
+  background-color: #2B2D42;
+  color: #F7F8FA;
+}
+
+:focus-visible {
+  outline: 2px solid #AC8740;
+  outline-offset: 2px;
+}
+
+/* Article typography */
+.prose {
+  --tw-prose-body: #454863;
+  --tw-prose-headings: #2B2D42;
+  --tw-prose-links: #2B2D42;
+  --tw-prose-bold: #2B2D42;
+  --tw-prose-bullets: #BDC6D1;
+  --tw-prose-hr: #DDE2E8;
+  --tw-prose-quotes: #2B2D42;
+  --tw-prose-quote-borders: #C39F54;
+  --tw-prose-th-borders: #DDE2E8;
+  --tw-prose-td-borders: #EFF3F5;
+}
+
+.prose h2 {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  scroll-margin-top: 6rem;
+  letter-spacing: -0.01em;
+}
+
+.prose h3 {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 600;
+  scroll-margin-top: 6rem;
+}
+
+.prose a {
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+
+.prose blockquote {
+  font-style: normal;
+  font-family: var(--font-display), sans-serif;
+}
+
+/* Utility: hide scrollbar for horizontal chip rows while keeping scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

@@ -12,13 +12,14 @@ export default function ScholarshipsPage() {
   const scholarships = getAllScholarships();
   const countries = getAllCountries();
   return (
-    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+    <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8 py-14">
       <Breadcrumbs items={[{ label: 'Scholarships' }]} />
-      <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink-700 mb-3">
-        Browse Scholarships
+      <h1 className="font-display text-4xl sm:text-5xl font-bold text-ink-800 tracking-tight mb-4">
+        Every scholarship, one database
       </h1>
-      <p className="text-ash max-w-2xl mb-8">
-        Search, filter, and compare scholarships by destination, degree level, and funding type. Every listing links to the official application source where available.
+      <p className="text-lg text-ink-500 max-w-2xl mb-10 leading-relaxed">
+        Search, filter, and compare by destination, degree level, and funding type. Every listing links straight
+        to its official application source.
       </p>
       <SearchFilters scholarships={scholarships} countries={countries} />
     </div>

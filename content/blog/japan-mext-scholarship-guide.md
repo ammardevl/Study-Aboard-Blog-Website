@@ -1,6 +1,6 @@
 ---
 title: "MEXT Scholarship Japan 2026: Eligibility, Benefits & Application Guide"
-description: "A complete guide to Japan's MEXT Scholarship — eligibility, funding coverage, required documents, application tracks, deadlines, and tips."
+description: "A complete guide to Japan's MEXT Scholarship, eligibility, funding coverage, required documents, application tracks, deadlines, and tips."
 excerpt: "How to apply for one of the world's longest-running government scholarships and study in Japan fully funded."
 date: "2026-06-21"
 countrySlug: "japan"
@@ -16,7 +16,7 @@ The **MEXT Scholarship**, offered by Japan's Ministry of Education, Culture, Spo
 ## Eligibility Criteria
 
 - Be a citizen of a country with diplomatic relations with Japan
-- Meet age requirements for your track (generally under 25 for undergraduate applicants, under 35 for graduate applicants — exceptions exist)
+- Meet age requirements for your track (generally under 25 for undergraduate applicants, under 35 for graduate applicants, exceptions exist)
 - Hold, or be completing, the academic qualification appropriate to your target level
 - Meet the academic performance requirement, generally a GPA equivalent of 2.8–3.0/4.0 or higher, though this varies by track and embassy
 - Be willing to learn Japanese, even for English-taught programmes, as many involve some Japanese language coursework
@@ -46,8 +46,8 @@ MEXT is a fully funded scholarship that typically includes:
 
 MEXT has two primary application routes:
 
-1. **Embassy Recommendation track** — apply directly through the Japanese Embassy or Consulate in your home country.
-2. **University Recommendation track** — apply directly to a Japanese university that has been authorized to nominate MEXT candidates.
+1. **Embassy Recommendation track**, apply directly through the Japanese Embassy or Consulate in your home country.
+2. **University Recommendation track**, apply directly to a Japanese university that has been authorized to nominate MEXT candidates.
 
 General steps:
 
@@ -64,11 +64,11 @@ General steps:
 
 ## Official Application Link
 
-👉 [Study in Japan — MEXT Official Portal](https://www.studyinjapan.go.jp/en/)
+👉 [Study in Japan, MEXT Official Portal](https://www.studyinjapan.go.jp/en/)
 
 ## Helpful Tips
 
-- The embassy track written exam typically covers English and, for some fields, subject-specific knowledge — prepare using past exam patterns where available from your local embassy.
+- The embassy track written exam typically covers English and, for some fields, subject-specific knowledge, prepare using past exam patterns where available from your local embassy.
 - Even for English-taught graduate programmes, basic Japanese language study is expected and often required as part of your coursework.
 - Be specific in your research plan about your intended academic advisor and department at your target Japanese university, especially for graduate applicants.
 - Japan's academic year commonly begins in April, so most MEXT placements are timed around that intake, though October intakes exist for some programmes.
@@ -76,7 +76,7 @@ General steps:
 ## Frequently Asked Questions
 
 **Is MEXT only for research-focused students?**
-No — MEXT funds undergraduate, master's, PhD, research student, teacher training, and Japanese studies tracks, covering a wide range of academic goals.
+No, MEXT funds undergraduate, master's, PhD, research student, teacher training, and Japanese studies tracks, covering a wide range of academic goals.
 
 **Do I need to speak Japanese to apply?**
 Not to apply, but many programmes include mandatory Japanese language coursework, and non-English-taught programmes will require increasing Japanese proficiency over time.

@@ -1,6 +1,6 @@
 ---
 title: "Chinese Government Scholarship (CSC) 2026: Eligibility, Benefits & Guide"
-description: "A complete guide to the Chinese Government Scholarship (CSC) — eligibility, funding, required documents, application process, deadlines, and tips."
+description: "A complete guide to the Chinese Government Scholarship (CSC), eligibility, funding, required documents, application process, deadlines, and tips."
 excerpt: "How to secure full funding to study in China at bachelor's, master's, or PhD level through the CSC."
 date: "2026-06-19"
 countrySlug: "china"
@@ -45,8 +45,8 @@ The CSC scholarship (Type A, full scholarship) typically covers:
 
 There are two main application routes:
 
-1. **Through the Chinese Embassy/Consulate track** — apply through your home country's Chinese Embassy Education Office, which nominates a quota of students each year.
-2. **Through the university track** — apply directly to a CSC-participating Chinese university, which then nominates you to the CSC.
+1. **Through the Chinese Embassy/Consulate track**, apply through your home country's Chinese Embassy Education Office, which nominates a quota of students each year.
+2. **Through the university track**, apply directly to a CSC-participating Chinese university, which then nominates you to the CSC.
 
 General steps:
 
@@ -62,13 +62,13 @@ Deadlines are set by each host university and can range from **December through 
 
 ## Official Application Link
 
-👉 [China Scholarship Council — Official Site](https://www.campuschina.org/)
+👉 [China Scholarship Council, Official Site](https://www.campuschina.org/)
 
 _(Add the direct application link for your chosen host university's international admissions portal here.)_
 
 ## Helpful Tips
 
-- Contact your target university's international students office directly — many provide guidance specific to CSC nomination.
+- Contact your target university's international students office directly, many provide guidance specific to CSC nomination.
 - A clear, well-written study/research plan carries significant weight, especially for master's and PhD applicants.
 - Apply to more than one university if possible, since CSC quotas and nomination outcomes vary by institution.
 - Start the notarization and translation of your academic documents early, as this step often takes longer than expected.
@@ -76,7 +76,7 @@ _(Add the direct application link for your chosen host university's internationa
 ## Frequently Asked Questions
 
 **Do I need to know Chinese to study in China on a CSC scholarship?**
-No — many CSC-funded programmes, especially at the graduate level, are taught fully in English, though Chinese-taught programmes are also widely available and often require HSK certification.
+No, many CSC-funded programmes, especially at the graduate level, are taught fully in English, though Chinese-taught programmes are also widely available and often require HSK certification.
 
 **Is accommodation guaranteed under CSC?**
 Type A (full) scholarships typically include free or subsidized on-campus accommodation, though details vary by host university.

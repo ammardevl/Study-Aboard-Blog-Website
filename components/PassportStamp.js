@@ -1,9 +1,11 @@
-export default function PassportStamp({ label = 'VERIFIED', className = '' }) {
+import { BadgeCheck } from 'lucide-react';
+
+export default function PassportStamp({ label = 'Verified', className = '' }) {
   return (
     <div
-      className={`inline-flex items-center justify-center rounded-full border-2 border-gold-600 text-gold-700 font-display font-semibold tracking-wide uppercase select-none rotate-[-8deg] ${className}`}
-      style={{ boxShadow: 'inset 0 0 0 2px rgba(217,164,65,0.35)' }}
+      className={`inline-flex items-center gap-1.5 rounded-full bg-brass-50 text-brass-700 font-semibold tracking-wide ${className}`}
     >
+      <BadgeCheck className="w-3.5 h-3.5" strokeWidth={2.25} />
       {label}
     </div>
   );

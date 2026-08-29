@@ -27,7 +27,7 @@ DAAD runs many individual programmes (for example, "EPOS" for development-relate
 
 Most DAAD scholarships include:
 
-- A monthly stipend (varies by degree level — generally higher for PhD candidates)
+- A monthly stipend (varies by degree level, generally higher for PhD candidates)
 - Health, accident, and personal liability insurance
 - Travel allowance
 - Study and research allowance in many programmes
@@ -46,11 +46,11 @@ Most DAAD scholarships include:
 
 ## Application Process
 
-1. **Choose the right programme** using the DAAD scholarship database — search by degree level, subject area, and home country.
+1. **Choose the right programme** using the DAAD scholarship database, search by degree level, subject area, and home country.
 2. **Check the specific programme's deadline and requirements**, as these vary significantly across DAAD's dozens of funding lines.
 3. **Prepare your documents**, especially a strong, specific letter of motivation.
 4. **Apply either directly through DAAD's online portal or through your chosen German university**, depending on the programme.
-5. **Interview stage** — some programmes include a short interview, in person or online.
+5. **Interview stage**, some programmes include a short interview, in person or online.
 6. **Await results**, typically communicated a few months after the deadline.
 
 ## Deadlines
@@ -59,19 +59,19 @@ Deadlines vary considerably by programme, but many popular master's and PhD scho
 
 ## Official Application Link
 
-👉 [DAAD Scholarship Database — Official Site](https://www.daad.de/en/)
+👉 [DAAD Scholarship Database, Official Site](https://www.daad.de/en/)
 
 ## Helpful Tips
 
-- Use DAAD's official scholarship database filter tool first — it's the most reliable way to find a programme that matches your profile precisely.
+- Use DAAD's official scholarship database filter tool first, it's the most reliable way to find a programme that matches your profile precisely.
 - Tailor your letter of motivation to the specific DAAD programme, not just "studying in Germany" in general.
 - If applying for a research-based programme, contact potential supervisors at German universities before submitting, and mention this contact in your application.
-- Many German public universities charge minimal tuition, so DAAD funding for these programmes goes primarily toward living costs — factor this into your budget planning.
+- Many German public universities charge minimal tuition, so DAAD funding for these programmes goes primarily toward living costs, factor this into your budget planning.
 
 ## Frequently Asked Questions
 
 **Do I need to know German to apply?**
-Not necessarily — many DAAD-funded master's and PhD programmes are taught fully in English, though German-language ones are also available and often prioritized for certain fields.
+Not necessarily, many DAAD-funded master's and PhD programmes are taught fully in English, though German-language ones are also available and often prioritized for certain fields.
 
 **Can I apply directly, or do I need a university offer first?**
 This depends on the programme. Some DAAD scholarships require you to apply directly to DAAD, while others require you to first secure admission to a partner university.

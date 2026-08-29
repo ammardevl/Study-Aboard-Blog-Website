@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { Bookmark } from 'lucide-react';
 
 const KEY = 'sp_favorites';
 
@@ -20,8 +21,10 @@ function setFavorites(list) {
 
 export default function FavoriteButton({ slug, className = '' }) {
   const [saved, setSaved] = useState(false);
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    setMounted(true);
     setSaved(getFavorites().includes(slug));
     const handler = () => setSaved(getFavorites().includes(slug));
     window.addEventListener('sp_favorites_changed', handler);
@@ -41,16 +44,15 @@ export default function FavoriteButton({ slug, className = '' }) {
     <button
       onClick={toggle}
       aria-pressed={saved}
+      suppressHydrationWarning
       className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium border transition-colors ${
-        saved
-          ? 'bg-gold-500 border-gold-500 text-ink-900'
-          : 'bg-white border-ink-200 text-ink-700 hover:border-gold-400'
+        mounted && saved
+          ? 'bg-ink-800 border-ink-800 text-paper'
+          : 'bg-white border-ink-200 text-ink-700 hover:border-brass-400'
       } ${className}`}
     >
-      <svg width="16" height="16" viewBox="0 0 24 24" fill={saved ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2">
-        <path d="M12 21s-6.5-4.35-9.3-8.3C1 10 1.5 6.5 4.5 5a5 5 0 016.5 1.5A5 5 0 0117.5 5c3 1.5 3.5 5 1.8 7.7C18.5 16.65 12 21 12 21z" strokeLinejoin="round" />
-      </svg>
-      {saved ? 'Saved' : 'Save'}
+      <Bookmark className="w-4 h-4" fill={mounted && saved ? 'currentColor' : 'none'} strokeWidth={2} />
+      {mounted && saved ? 'Saved' : 'Save'}
     </button>
   );
 }

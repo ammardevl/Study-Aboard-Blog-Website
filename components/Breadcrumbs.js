@@ -1,19 +1,20 @@
 import Link from 'next/link';
+import { ChevronRight } from 'lucide-react';
 
 export default function Breadcrumbs({ items }) {
   return (
-    <nav aria-label="Breadcrumb" className="text-sm text-ash mb-6">
-      <ol className="flex flex-wrap items-center gap-1.5">
+    <nav aria-label="Breadcrumb" className="text-sm text-ink-500 mb-6">
+      <ol className="flex flex-wrap items-center gap-1">
         <li>
-          <Link href="/" className="hover:text-gold-600">Home</Link>
+          <Link href="/" className="hover:text-brass-600 transition-colors">Home</Link>
         </li>
         {items.map((item, i) => (
-          <li key={i} className="flex items-center gap-1.5">
-            <span className="text-ink-200">/</span>
+          <li key={i} className="flex items-center gap-1">
+            <ChevronRight className="w-3.5 h-3.5 text-ink-300" />
             {item.href ? (
-              <Link href={item.href} className="hover:text-gold-600">{item.label}</Link>
+              <Link href={item.href} className="hover:text-brass-600 transition-colors">{item.label}</Link>
             ) : (
-              <span className="text-ink-700 font-medium">{item.label}</span>
+              <span className="text-ink-800 font-medium">{item.label}</span>
             )}
           </li>
         ))}

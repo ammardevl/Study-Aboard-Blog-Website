@@ -1,6 +1,6 @@
 ---
 title: "New Zealand Government Scholarships 2026: Eligibility, Benefits & Guide"
-description: "A complete guide to New Zealand Government Scholarships — eligibility, funding coverage, required documents, application process, deadlines, and tips."
+description: "A complete guide to New Zealand Government Scholarships, eligibility, funding coverage, required documents, application process, deadlines, and tips."
 excerpt: "How students from partner countries can study in New Zealand fully funded through government scholarships."
 date: "2026-06-23"
 countrySlug: "new-zealand"
@@ -15,7 +15,7 @@ readTime: "7 min read"
 
 ## Eligibility Criteria
 
-- Be a citizen of an eligible partner country (lists vary by region — Pacific, ASEAN, Latin America, and Africa scholarships each maintain slightly different country lists)
+- Be a citizen of an eligible partner country (lists vary by region, Pacific, ASEAN, Latin America, and Africa scholarships each maintain slightly different country lists)
 - Meet minimum academic requirements, generally a GPA equivalent of 2.8/4.0 or higher
 - Meet English proficiency requirements, typically IELTS 6.0–6.5 depending on study level
 - Be unable to otherwise afford to study in New Zealand without scholarship support (many tracks are needs-based as well as merit-based)
@@ -58,11 +58,11 @@ Deadlines vary by region and country, generally falling between **February and J
 
 ## Official Application Link
 
-👉 [New Zealand Government Scholarships — Official Site](https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/)
+👉 [New Zealand Government Scholarships, Official Site](https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/)
 
 ## Helpful Tips
 
-- Choose a field of study connected to your home country's development priorities — many New Zealand scholarship tracks prioritize sectors like agriculture, renewable energy, health, and education.
+- Choose a field of study connected to your home country's development priorities, many New Zealand scholarship tracks prioritize sectors like agriculture, renewable energy, health, and education.
 - Because several tracks are needs-based as well as merit-based, be transparent and thorough when documenting your financial circumstances.
 - Contact your local New Zealand High Commission early, as some tracks include information sessions or webinars for prospective applicants.
 - Prepare your personal statement to clearly connect your intended study with concrete plans back in your home country.
@@ -70,13 +70,13 @@ Deadlines vary by region and country, generally falling between **February and J
 ## Frequently Asked Questions
 
 **Are New Zealand Government Scholarships only for postgraduate study?**
-No — depending on the specific regional track, both undergraduate and postgraduate study are supported, alongside some short-course and vocational training scholarships.
+No, depending on the specific regional track, both undergraduate and postgraduate study are supported, alongside some short-course and vocational training scholarships.
 
 **Is financial need considered in the selection process?**
-Yes, for many tracks — unlike some purely merit-based scholarships, several New Zealand government scholarship lines are explicitly needs-based as well as merit-based.
+Yes, for many tracks, unlike some purely merit-based scholarships, several New Zealand government scholarship lines are explicitly needs-based as well as merit-based.
 
 **Can I apply if I already live in New Zealand?**
-Generally no — most tracks require applicants to be residing in, and applying from, their eligible home country at the time of application.
+Generally no, most tracks require applicants to be residing in, and applying from, their eligible home country at the time of application.
 
 **Do I need a university offer before applying?**
-Requirements vary by track — some require you to have or obtain an offer from a New Zealand institution as part of the process, so check your specific scholarship's guidelines carefully.
+Requirements vary by track, some require you to have or obtain an offer from a New Zealand institution as part of the process, so check your specific scholarship's guidelines carefully.
